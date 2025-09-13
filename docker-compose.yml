@@ -1,0 +1,17 @@
+version: 2
+
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - UPLOAD_DIR=uploads
+      - OUTPUT_DIR=outputs
+      - MAX_FILE_SIZE=500MB
+      - ALLOWED_EXTENSIONS=mp4,mov,avi,mkv,wmv,flv,webm
+      - CLEANUP_INTERVAL=3600
+    volumes:
+      - ./uploads:/app/uploads
+      - ./outputs:/app/outputs
+    restart: unless-stopped

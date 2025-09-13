@@ -1,0 +1,21 @@
+# Render deployment configuration
+# This file contains environment variables for Render deployment
+
+# Application settings
+UPLOAD_DIR=uploads
+OUTPUT_DIR=outputs
+MAX_FILE_SIZE=500MB
+ALLOWED_EXTENSIONS=mp4,mov,avi,mkv,wmv,flv,webm
+CLEANUP_INTERVAL=3600
+
+# Python settings
+PYTHON_VERSION=3.11
+PYTHONPATH=/app
+
+# Server settings
+HOST=0.0.0.0
+PORT=8000
+WORKERS=1
+
+# Logging
+LOG_LEVEL=INFO
